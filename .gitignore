@@ -1,0 +1,34 @@
+# === Carpetas de datos del proyecto (PyBackup) ===
+Backups/
+MyFiles/
+*_backup/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# === Entornos virtuales y variables de entorno ===
+.venv/
+venv/
+env/
+.env
+
+# === Editor (VS Code) ===
+.vscode/
+
+# === Archivos de sistema (Windows / macOS / Linux) ===
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# === Logs y respaldos comprimidos (por si escalas el script) ===
+*.log
+*.zip
+*.tar.gz
